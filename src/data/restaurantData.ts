@@ -1,3 +1,10 @@
+import aboutHearthImg from '../assets/images/about_open_hearth_1796979558874.jpg';
+import dishBaursakSorpaImg from '../assets/images/dish_baursak_sorpa_1796975572663.jpg';
+import dishBeshbarmakImg from '../assets/images/dish_beshbarmak_modern_1796975570202.jpg';
+import dishLambRackImg from '../assets/images/dish_lamb_rack_1796975571724.jpg';
+import dishStracciatellaImg from '../assets/images/dish_stracciatella_tomatoes_1796975574488.jpg';
+import dishTaryMedovikImg from '../assets/images/dish_tary_medovik_1796975573426.jpg';
+import heroAstanaImg from '../assets/images/hero_astana_dining_1796975572762.jpg';
 import {
   DeliveryZone,
   DietaryTag,
@@ -26,12 +33,12 @@ export const RESTAURANT_INFO = {
 } as const;
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_astana_dining_1796975572762.jpg',
+  src: heroAstanaImg,
   alt: 'Вечерний зал ресторана ESIL в Астане с панорамным видом на реку Есиль и левый берег',
 };
 
 export const ABOUT_HEARTH_IMAGE = {
-  src: '/src/assets/images/about_open_hearth_1796979558874.jpg',
+  src: aboutHearthImg,
   alt: 'Открытый очаг и базальтовая стойка кухни ресторана ESIL в Астане с тёплым светом углей',
 };
 
@@ -114,7 +121,7 @@ export const MENU_DISHES: Dish[] = [
       'Тонкое домашнее тесто ручной раскатки, говяжье ребро 12-часового томления, подкопчённый казы и обожжённый шалот.',
     ingredients:
       'Говядина акмолинская, казы ручной набивки, пшеничное тесто на фермерских яйцах, лук-шалот, луковый туздык, зелёное масло шнитт-лука, чёрный перец кампот.',
-    image: '/src/assets/images/dish_beshbarmak_modern_1796975570202.jpg',
+    image: dishBeshbarmakImg,
     imageAlt: 'Современная подача бешбармака с томлёной говядиной, казы и зелёным маслом',
     featuredTier: 'primary',
     dietary: [DietaryTag.CHEF],
@@ -153,7 +160,7 @@ export const MENU_DISHES: Dish[] = [
       'Корейка молодого ягнёнка в корочке из дикого тимьяна, шелковистое пюре из печёного баклажана и соус жу с гранатом.',
     ingredients:
       'Каре фермерского ягнёнка, печёный на углях баклажан, тахини, молодая глазированная морковь, гранатовый демиглас, тимьян, оливковое масло первого отжима.',
-    image: '/src/assets/images/dish_lamb_rack_1796975571724.jpg',
+    image: dishLambRackImg,
     imageAlt: 'Каре ягнёнка с пюре из печёного баклажана, мини-морковью и гранатовым соусом',
     featuredTier: 'primary',
     dietary: [DietaryTag.CHEF, DietaryTag.GLUTEN_FREE],
@@ -193,7 +200,7 @@ export const MENU_DISHES: Dish[] = [
       'Сливочная страчателла местной сыроварни, очищенные разноцветные томаты, хрустящая зелёная гречка и базиликовое масло.',
     ingredients:
       'Фермерская страчателла холодного копчения, томаты узбекские и жёлтые, воздушная жареная гречка, выдержанный медовый бальзамик, зелёное масло базилика, морская соль.',
-    image: '/src/assets/images/dish_stracciatella_tomatoes_1796975574488.jpg',
+    image: dishStracciatellaImg,
     imageAlt: 'Копчёная страчателла с разноцветными томатами, хрустящей гречкой и базиликовым маслом',
     featuredTier: 'primary',
     dietary: [DietaryTag.VEGETARIAN, DietaryTag.GLUTEN_FREE],
@@ -221,7 +228,7 @@ export const MENU_DISHES: Dish[] = [
       'Пышные горячие баурсаки из печи и прозрачный насыщенный бульон на бараньей лопатке со свежим укропом и зелёным луком.',
     ingredients:
       'Бульон из степной баранины, мякоть томлёной баранины, зелёный лук, укроп, душистый перец, пшеничная мука высшего сорта, домашний кефир, топлёное сливочное масло.',
-    image: '/src/assets/images/dish_baursak_sorpa_1796975572663.jpg',
+    image: dishBaursakSorpaImg,
     imageAlt: 'Свежие золотистые баурсаки на льняной салфетке и янтарная сорпа в тёмной керамической пиале',
     featuredTier: 'secondary',
     dietary: [DietaryTag.CHEF],
@@ -250,7 +257,7 @@ export const MENU_DISHES: Dish[] = [
       'Тонкие коржи на алтайском гречишном мёде, крошка карамелизованного пшена тары, нежный крем-каймак и кедровый орех.',
     ingredients:
       'Гречишный мёд, обжаренное пшено тары, свежий фермерский каймак, сметана 30%, кедровые орехи, хрустящий медовый тюиль.',
-    image: '/src/assets/images/dish_tary_medovik_1796975573426.jpg',
+    image: dishTaryMedovikImg,
     imageAlt: 'Слоёный гречишный медовик с посыпкой из тары, кремом каймак и медовым тюилем',
     featuredTier: 'secondary',
     dietary: [DietaryTag.CHEF, DietaryTag.VEGETARIAN],
